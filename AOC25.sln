@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AOC25.Day01", "AOC25.Day01\AOC25.Day01.csproj", "{F4F8CA89-FC56-4A90-AEFA-221E005C4CCF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AOC25.Day02", "AOC25.Day02\AOC25.Day02.csproj", "{44A573E0-0E92-4A00-80AD-95E183F7EB21}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{F4F8CA89-FC56-4A90-AEFA-221E005C4CCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F4F8CA89-FC56-4A90-AEFA-221E005C4CCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F4F8CA89-FC56-4A90-AEFA-221E005C4CCF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44A573E0-0E92-4A00-80AD-95E183F7EB21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44A573E0-0E92-4A00-80AD-95E183F7EB21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44A573E0-0E92-4A00-80AD-95E183F7EB21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44A573E0-0E92-4A00-80AD-95E183F7EB21}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
